@@ -33,7 +33,8 @@
     ['clic_calendario', 'Aggiungi al calendario'],
     ['clic_mappa', 'Come arrivare'],
     ['clic_dossier', 'Richiedi il dossier'],
-    ['clic_email', 'Email: clic o copia dell’indirizzo']
+    ['clic_email', 'Email: clic o copia dell’indirizzo'],
+    ['clic_whatsapp', 'WhatsApp ufficio stampa']
   ];
   var LINK = [
     ['WhatsApp', 'whatsapp'],
