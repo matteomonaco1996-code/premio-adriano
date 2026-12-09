@@ -563,6 +563,7 @@ h2::after {
   .fascia, .bordo-alto, .azioni, .copia { display: none; }
   .sezione { padding-block: 28px; }
   .voce, .percorso__citazione, .relatori li, .programma__elenco > li, .iniziative > li, .categorie li,
-  .percorso li, .organi article, .partner li, .contatti > div, .scheda > div, .breve__griglia > div { break-inside: avoid; }
+  .percorso li, .organi article, .partner li, .contatti > div, .scheda > div, .breve__griglia > div,
+  .livelli, .piede { break-inside: avoid; }
   h2, h3, h4, .intestazione { break-after: avoid; }
 }
