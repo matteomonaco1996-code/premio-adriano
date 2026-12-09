@@ -389,6 +389,31 @@ h2::after {
 .iniziative__testo { max-width: 42rem; }
 .iniziative__testo p { color: var(--grigio); }
 
+.iniziative__nome h4 { font-size: clamp(1.35rem, 2.1vw, 1.65rem); font-weight: 600; line-height: 1.2; }
+
+.voci { display: grid; gap: 28px; max-width: 42rem; }
+.voce { margin: 0; padding-left: 20px; border-left: 4px solid var(--ambra); display: grid; gap: 10px; }
+.voce blockquote { margin: 0; }
+.voce p { font-size: clamp(1.2rem, 1.8vw, 1.35rem); line-height: 1.45; }
+.voce figcaption { color: var(--grigio); font-size: 1rem; line-height: 1.4; }
+.voce figcaption strong { display: block; color: var(--nero); font-size: 1.0625rem; }
+
+.premiati { margin-top: clamp(64px, 8vw, 104px); }
+.premiati__titolo { font-size: clamp(1.75rem, 3.2vw, 2.4rem); font-weight: 600; line-height: 1.12; letter-spacing: -.01em; }
+.premiati__titolo::after { content: ""; display: block; width: 56px; height: 5px; margin-top: 16px; background: var(--ambra); }
+.programma__voci a { color: var(--nero); text-underline-offset: 3px; }
+.categorie__speciale a { color: var(--bianco); text-underline-offset: 3px; font-weight: 600; }
+.categorie__speciale a:hover { color: var(--ambra); }
+.categorie__speciale a:focus-visible { outline-color: var(--ambra); }
+
+.percorso__citazione { margin: 0 0 clamp(36px, 5vw, 56px); max-width: 52rem; padding-left: 20px; border-left: 4px solid var(--ambra); display: grid; gap: 10px; }
+.percorso__citazione blockquote { margin: 0; }
+.percorso__citazione p { font-size: clamp(1.15rem, 1.7vw, 1.3rem); line-height: 1.5; color: var(--bianco); }
+.percorso__citazione figcaption { color: rgba(255, 255, 255, .78); font-size: 1rem; line-height: 1.4; }
+
+.partner__nota { margin-top: 22px; max-width: 46rem; color: var(--grigio); font-size: 1.0625rem; }
+.partner__nota strong { color: var(--nero); font-weight: 700; }
+
 .organi { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
 .organi article { border-top: 2px solid var(--nero); padding-top: 20px; display: grid; gap: 10px; align-content: start; }
 .organi h3 { font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
