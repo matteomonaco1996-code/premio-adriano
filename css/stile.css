@@ -508,6 +508,12 @@ h2::after {
 .articolo__avviso { max-width: 46rem; margin-top: 8px; color: var(--grigio); font-size: 1rem; }
 .articolo .azioni { margin-top: clamp(32px, 5vw, 48px); }
 
+.filmato { display: grid; gap: 12px; }
+.filmato video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--nero); }
+.filmato figcaption { max-width: 42rem; color: var(--grigio); font-size: 1rem; line-height: 1.5; }
+.filmato figcaption strong { color: var(--nero); font-weight: 700; }
+.filmato figcaption span { display: block; margin-top: 6px; }
+
 .galleria { columns: 2; column-gap: clamp(14px, 2vw, 24px); }
 .galleria figure { break-inside: avoid; display: grid; gap: 8px; margin-bottom: clamp(18px, 2.4vw, 28px); }
 .galleria--striscia {
@@ -593,6 +599,6 @@ h2::after {
   .sezione { padding-block: 28px; }
   .voce, .percorso__citazione, .relatori li, .programma__elenco > li, .iniziative > li, .categorie li,
   .percorso li, .organi article, .partner li, .contatti > div, .scheda > div, .breve__griglia > div,
-  .livelli, .piede, .galleria figure, .articolo__apertura, .articolo__premi li { break-inside: avoid; }
+  .livelli, .piede, .filmato, .galleria figure, .articolo__apertura, .articolo__premi li { break-inside: avoid; }
   h2, h3, h4, .intestazione { break-after: avoid; }
 }

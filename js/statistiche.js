@@ -35,7 +35,8 @@
     ['clic_mappa', 'Come arrivare'],
     ['clic_dossier', 'Richiedi il dossier'],
     ['clic_email', 'Email: clic o copia dell’indirizzo'],
-    ['clic_whatsapp', 'WhatsApp ufficio stampa']
+    ['clic_whatsapp', 'WhatsApp ufficio stampa'],
+    ['video_avvio', 'Video del Premio: avvio']
   ];
   var LINK = [
     ['WhatsApp', 'whatsapp'],

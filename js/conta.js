@@ -140,4 +140,12 @@
     contati[nome] = true;
     invia([nome]);
   });
+
+  document.addEventListener('play', function (e) {
+    var el = e.target;
+    var nome = el && el.getAttribute ? el.getAttribute('data-conta-avvio') : null;
+    if (!nome || contati[nome]) return;
+    contati[nome] = true;
+    invia([nome]);
+  }, true);
 })();
