@@ -25,6 +25,7 @@
   var LINGUE = [['lingua_it', 'Italiano'], ['lingua_altra', 'Altre lingue']];
   var PAGINE = [
     ['pagina_home', 'Pagina principale'],
+    ['pagina_cerimonia', 'Resoconto della cerimonia'],
     ['pagina_privacy', 'Privacy e cookie'],
     ['pagina_note', 'Note legali'],
     ['pagina_404', 'Pagina non trovata']
